@@ -1,5 +1,3 @@
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Platform      | OS Version    | Python Version  | OpenJPEG Version  | glymur | Status  |
+| ------------- |:-------------:| ---------------:| -----------------:|-------:|--------:|
+| Mac OS X      | 10.6.8        | MacPorts 2.6.8  | 1.5.1, 2.0+       | 0.3.0  | 354/456 |
