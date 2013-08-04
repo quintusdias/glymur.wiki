@@ -11,3 +11,5 @@
 | Linux i386    | Fedora 17     | 2.7             | 1.4.0             | 0.3.0  | 171/456 |
 | Linux i386    | CentOS 6.3    | 2.6             | 1.3.0             | 0.3.0  | 169/456 |
 | Linux armh    | Debian Wheezy (raspberry pi) | 2.7   | 1.3.0        | 0.3.0  | 171/456 |
+| Windows i386  | XP            | WinPython 2.7   | 1.5.1, 2.0.0      | 0.3.0  | 267/455 |
+| Windows i386  | XP            | WinPython 3.3.2 | 1.5.1, 2.0+       | 0.3.0  | 307/455 |
