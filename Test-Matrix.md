@@ -13,3 +13,10 @@
 | Linux armh    | Debian Wheezy (raspberry pi) | 2.7   | 1.3.0        | 0.3.0  | 171/456 |
 | Windows i386  | XP            | WinPython 2.7   | 1.5.1, 2.0.0      | 0.3.0  | 267/455 |
 | Windows i386  | XP            | WinPython 3.3.2 | 1.5.1, 2.0+       | 0.3.0  | 307/455 |
+
+* Make release branch, qualify on all platforms.
+* Pylint on entire package should exceed 0.95.
+* pep8 should be pass cleanly.
+* Coverage should exceed 95%.
+* Make release candidate, push to Pypi, qualify in virtual environment.
+* Merge release branch to master, tag, push to master, push to Pypi.
