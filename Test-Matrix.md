@@ -12,6 +12,9 @@
 | System        | Ubuntu 14.04 x64   | 2.7.6   | 1.3.0     | d03870c | x       |
 | System        | Ubuntu 14.04 x64   | 3.4.0   | 1.3.0     | d03870c | x       |
 | Anaconda      | CentOS 6.6         | 3.4.1   | 1.3.0     | d03870c | x       |
+| Macports      | 10.6.8             |         | 1.5       |         |         |
+| Macports      | 10.6.8             |         | 2.1.0     |         |         |
+| Anaconda      | 10.6.8             |         | none      |         |         |
 
 * Make release branch, qualify on all platforms.
 * Pylint on entire package should exceed 0.95.
