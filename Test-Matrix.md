@@ -10,6 +10,7 @@
 | System        | Linux Mint 17 x64  | 3.4.0   | 1.3.0     | d03870c | x       |
 | System        | Linux Mint 17 x64  | 3.4.0   | 2.1.0     | d03870c | x       |
 | System        | Linux Mint 17 x32  | 2.7.6   | None      | 982e70b | x       |
+| System        | Linux Mint 17 x32  | 3.4.0   | None      | 982e70b | x       |
 | System        | Ubuntu 14.04 x64   | 2.7.6   | 1.3.0     | d03870c | x       |
 | System        | Ubuntu 14.04 x64   | 3.4.0   | 1.3.0     | d03870c | x       |
 | Anaconda      | CentOS 6.6         | 3.4.1   | 1.3.0     | d03870c | x       |
