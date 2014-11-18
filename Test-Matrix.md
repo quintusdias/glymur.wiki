@@ -15,6 +15,8 @@
 | Macports      | 10.6.8             |         | 1.5       |         |         |
 | Macports      | 10.6.8             |         | 2.1.0     |         |         |
 | Anaconda      | 10.6.8             |         | none      |         |         |
+| System        | Fedora 20 x64      | 2.7.5   | 1.5.1     | d03870c | x       |
+| System        | Fedora 20 x64      | 3.3.2   | 1.5.1     | d03870c | x       |
 
 * Make release branch, qualify on all platforms.
 * Pylint on entire package should exceed 0.95.
