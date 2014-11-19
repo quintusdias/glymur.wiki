@@ -1,10 +1,10 @@
 | Platform      | OS Version         | Python  | OpenJPEG  | glymur  | test status |
 | ------------- |:------------------:| -------:| ---------:|--------:|--------:|
-| Cygwin        | Win7               | 2.7     | ?         |         |         |
-| Anaconda      | Win7               | 3.4     | none      | d03870c | x       |
-| Anaconda      | Win7               | 3.4     | 2.1.0     | d03870c | x       |
-| Anaconda      | Win7               | 2.7     | none      |         |         |
-| Anaconda      | Win7               | 2.7     | 2.1.0     |         |         |
+| Cygwin        | Win7               | 2.7     | ?         | 982e70b | x       |
+| Anaconda      | Win7               | 3.4     | none      | 982e70b | x       |
+| Anaconda      | Win7               | 3.4     | 2.1.0     | 982e70b | x       |
+| Anaconda      | Win7               | 2.7     | none      | 982e70b | x       |
+| Anaconda      | Win7               | 2.7.7   | 2.1.0     | 982e70b | x       |
 | System        | Linux Mint 17 x64  | 2.7.6   | 1.3.0     | 982e70b | x       |
 | System        | Linux Mint 17 x64  | 2.7.6   | 2.1.0     | 982e70b | x       |
 | System        | Linux Mint 17 x64  | 3.4.0   | 1.3.0     | 982e70b | x       |
@@ -14,9 +14,11 @@
 | System        | Ubuntu 14.04 x64   | 2.7.6   | 1.3.0     | 982e70b | x       |
 | System        | Ubuntu 14.04 x64   | 3.4.0   | 1.3.0     | 982e70b | x       |
 | Anaconda      | CentOS 6.6         | 3.4.1   | 1.3.0     | 982e70b | x       |
-| Macports      | 10.6.8             |         | 1.5       |         |         |
-| Macports      | 10.6.8             |         | 2.1.0     |         |         |
-| Anaconda      | 10.6.8             |         | none      |         |         |
+| Macports      | 10.6.8             | 3.4.2   | 1.5       | 982e70b | x       |
+| Macports      | 10.6.8             | 3.4.2   | 2.1.0     | 982e70b | x       |
+| Macports      | 10.6.8             | 2.7.8   | 1.5       | 982e70b | x       |
+| Macports      | 10.6.8             | 2.7.8   | 2.1.0     | 982e70b | x       |
+| Anaconda      | 10.6.8             | 3.4.1   | none      | 982e70b | x       |
 | System        | Fedora 20 x64      | 2.7.5   | 1.5.1     | 982e70b | x       |
 | System        | Fedora 20 x64      | 3.3.2   | 1.5.1     | 982e70b | x       |
 
