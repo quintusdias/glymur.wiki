@@ -27,4 +27,6 @@
 * pep8 should be pass cleanly.
 * Coverage should exceed 95%.
 * Make release candidate, push to Pypi, qualify in virtual environment.
+* Verify that docs are building at readthedocs
 * Merge release branch to master, tag, push to master, push to Pypi.
+* Verify that release branch docs are the default
