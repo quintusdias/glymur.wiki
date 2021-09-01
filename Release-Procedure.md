@@ -2,7 +2,7 @@
 * If a new version of python is out, make sure that both README.md and the trove classifiers mention it
 * Change the release number in glymur/version.py and docs/source/conf.py.
 * Update Changes.txt, it should match docs/source/whatsnew
-* Make release candidate, push to Pypi, check results of travis-ci and appveyor
+* Push to origin, check results of travis-ci and appveyor
 * Verify that docs are building at readthedocs.org.  You must create a version for release-x.y.z first.
 * Merge release branch to master, tag, push to master, push to Pypi.
 * Verify that release branch docs are the default
