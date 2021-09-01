@@ -4,6 +4,7 @@
 * Update Changes.txt, it should match docs/source/whatsnew
 * Push to origin, check results of travis-ci and appveyor
 * Verify that docs are building at readthedocs.org.  You must create a version for release-x.y.z first.
+* Verify that release branch docs are the default
 * Merge release branch to master, tag, push to master, push tags to master
 * push to Pypi with **python setup.py sdist** and **twine upload dist/***
-* Verify that release branch docs are the default
+* Watch for a notification from github that the glymur feedstock has updated.  Merge the PR.
