@@ -1,6 +1,6 @@
 * Branch to release-x.y.z
 * If a new version of python is out, make sure that both README.md and the trove classifiers mention it
-* Change the release number in glymur/version.py and docs/source/conf.py.
+* Change the release number in glymur/version.py, docs/source/conf.py, and setup.cfg.
 * Update Changes.txt, it should match docs/source/whatsnew
 * Update docs/source/conf.py copyright year if necessary
 * Push to origin, check results of travis-ci and appveyor
