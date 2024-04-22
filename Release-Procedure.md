@@ -1,4 +1,4 @@
-* Branch to release-x.y.z
+* Branch to release-x.y.z-rcX
 * If a new version of python is out, make sure that both README.md and the trove classifiers mention it
 * Change the release number in glymur/version.py, docs/source/conf.py, and setup.cfg.
 * Update Changes.txt, it should match docs/source/whatsnew
