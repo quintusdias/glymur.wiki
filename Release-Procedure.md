@@ -7,5 +7,5 @@
 * Verify that docs are building at readthedocs.org.  You must create a version for release-x.y.z first.
 * Verify that release branch docs are the default
 * Merge release branch to master, push to master
-* push to Pypi with **python -m build**  and **twine upload dist/***
+* push to Pypi with **python -m build**  and **twine upload -u __token__ -p XXXXXX dist/***
 * Watch for a notification from github that the glymur feedstock has updated.  Merge the PR.
