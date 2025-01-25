@@ -4,7 +4,8 @@
 * Change the release number in glymur/version.py, docs/source/conf.py, and setup.cfg.
 * Update Changes.txt, it should match docs/source/whatsnew
 * Update docs/source/conf.py copyright year if necessary
-* Push to origin - release branch, check results of appveyor
+* Tag the release
+* Push to origin - release branch, check results of circleci, appveyor
 * Verify that docs are building at readthedocs.org.  You must create a version for release-x.y.z first.
 * Verify that release branch docs are the default
 * Merge release branch to master, push to master
