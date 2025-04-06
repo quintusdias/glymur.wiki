@@ -1,7 +1,8 @@
 * Test on s390x before deciding to release
+* Ensure that the docs build locally without error.
 * Branch to release-x.y.z-rcX
 * If a new version of python is out, make sure that both README.md and the trove classifiers mention it
-* Change the release number in glymur/version.py, docs/source/conf.py, and setup.cfg.
+* Change the release number in glymur/version.py, docs/source/conf.py, and pyproject.toml.
 * Update Changes.txt, it should match docs/source/whatsnew
 * Update docs/source/conf.py copyright year if necessary
 * Tag the release
